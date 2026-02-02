@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day</title>
+    <style>
+        body {
+            /* Твой фон 1.jpg */
+            background-image: url('1.jpg'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end; /* Сдвигаем всё к нижнему краю */
+            height: 100vh;
+            margin: 0;
+            padding-bottom: 15vh; /* Отступ кнопки от самого низа экрана */
+            font-family: 'Arial', sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* Убираем белый квадрат, оставляем только кнопку */
+        .button-container {
+            text-align: center;
+            width: 100%;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background-color: #ff4d6d;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 20px;
+            /* Тень, чтобы кнопка выделялась на фоне сердечек */
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            border: 2px solid white; /* Белый контур добавит стиля */
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            background-color: #ff758f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="button-container">
+        <a href="page2.html" class="btn">Тебе письмо! ✉️</a>
+    </div>
+
+</body>
+</html>
